@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** I no longer use this role and can't keep it maintained or tested. Existing Galaxy installs keep working, but there will be no further fixes.
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
